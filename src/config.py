@@ -1,0 +1,13 @@
+DATA_PATH = "data/sampled.csv"
+
+TEST_SIZE = 0.2
+RANDOM_STATE = 42
+
+BATCH_SIZE = 128
+EPOCHS = 10
+LEARNING_RATE = 0.001
+
+ATTACK_RATIOS = [0.01, 0.05, 0.1, 0.2]
+
+KDE_KERNEL = "gaussian"
+KDE_BANDWIDTHS = [1e-6, 1e-5, 1e-4, 1e-3]
